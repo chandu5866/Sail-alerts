@@ -1,6 +1,10 @@
 {
   "date": "2026-12-01",
-  "sent": [],
+  "sent": [
+    "ADANIENT:0945:ema15:ENTRY",
+    "ADANIENT:0945:ema15:T1",
+    "ADANIENT:0945:ema15:EXIT"
+  ],
   "missed": [],
   "plan_sent": true,
   "done": false
