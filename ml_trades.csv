@@ -1,2 +1,3 @@
 date,symbol,side,setup,confidence,entry,t1,t2,outcome,t1_hit,net,alerted,status
 2026-12-01,ADANIENT,SELL,ema15,0.847,2629.8,2614.0,2566.7,T1BE,1,88.51,1,paper
+2026-12-07,GAIL,SELL,st15,0.795,192.2,191.05,187.6,STOP,0,-1125.35,1,paper
