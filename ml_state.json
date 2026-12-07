@@ -1,7 +1,10 @@
 {
-  "date": "2026-12-04",
-  "sent": [],
+  "date": "2026-12-07",
+  "sent": [
+    "GAIL:1000:st15:ENTRY",
+    "GAIL:1000:st15:EXIT"
+  ],
   "missed": [],
   "plan_sent": true,
-  "done": true
+  "done": false
 }
